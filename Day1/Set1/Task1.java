@@ -1,5 +1,5 @@
+package Day1.com.hexaware;
 
-package com.example;
 
 import java.io.*;
 import java.util.*;
